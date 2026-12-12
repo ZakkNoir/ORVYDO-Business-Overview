@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://orvydo.com/"><img src="ORVYDO%20Business_%20V%C5%A1e%20pod%20kontrolou.png" alt="ORVYDO Business – aperçu illustratif du produit" width="100%" /></a>
+
 # ORVYDO Business
 
 **Gardez la maîtrise de vos documents, obligations et échéances professionnelles.**
