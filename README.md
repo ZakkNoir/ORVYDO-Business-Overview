@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://orvydo.com/"><img src="ORVYDO%20Business_%20V%C5%A1e%20pod%20kontrolou.png" alt="ORVYDO Business – illustrative product preview" width="100%" /></a>
+
 # ORVYDO Business
 
 **Business documents. Compliance obligations. Important deadlines. One place.**
