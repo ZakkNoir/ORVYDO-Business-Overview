@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://orvydo.com/"><img src="ORVYDO%20Business_%20V%C5%A1e%20pod%20kontrolou.png" alt="ORVYDO Business – ilustrační náhled produktu" width="100%" /></a>
+
 # ORVYDO Business
 
 **Firemní dokumenty, povinnosti a důležité termíny pod kontrolou.**
