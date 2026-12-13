@@ -10,7 +10,7 @@ Sledování termínů, správa dokumentů a firemních povinností v jedné prof
 
 **Méně administrativy. Méně stresu. Více času na podnikání.**
 
-[Oficiální web](https://orvydo.com/cs/) · [Interaktivní prohlídka (EN)](https://orvydo.com/interactive-demo/) · [Ceník (EN)](https://orvydo.com/pricing/) · **[Předběžný přístup (EN)](https://orvydo.com/early-access/)**
+[Oficiální web](https://orvydo.com/cs/) · [Interaktivní prohlídka (EN)](https://orvydo.com/interactive-demo/) · [Ceník (EN)](https://orvydo.com/pricing/) · [AI produktový poradce (ChatGPT)](https://chatgpt.com/b/https-orvydo-com) · **[Předběžný přístup (EN)](https://orvydo.com/early-access/)**
 
 [English](README.md) · **Čeština** · [Slovenčina](README.sk.md) · [Français](README.fr.md)
 
@@ -106,7 +106,7 @@ ORVYDO Business je komerční SaaS s tarify podle kapacity. Všechny tarify zahr
 
 **Důležité termíny na očích. Jasná odpovědnost. Doklady vždy po ruce.**
 
-[**Předběžný přístup (EN)**](https://orvydo.com/early-access/) · [Produktová prohlídka (EN)](https://orvydo.com/interactive-demo/) · [Kontakt (EN)](https://orvydo.com/contact/)
+[**Předběžný přístup (EN)**](https://orvydo.com/early-access/) · [Produktová prohlídka (EN)](https://orvydo.com/interactive-demo/) · [Kontakt (EN)](https://orvydo.com/contact/) · [AI produktový poradce (ChatGPT)](https://chatgpt.com/b/https-orvydo-com)
 
 Registrace k předběžnému přístupu je bezplatná, nezávazná a nevyžaduje platební kartu.
 
