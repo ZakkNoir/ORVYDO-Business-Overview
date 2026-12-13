@@ -10,7 +10,7 @@ Suivi des échéances, gestion documentaire et obligations professionnelles réu
 
 **Moins d'administration. Moins de stress. Plus de temps pour votre entreprise.**
 
-[Site officiel](https://orvydo.com/fr/) · [Visite interactive (EN)](https://orvydo.com/interactive-demo/) · [Tarifs (EN)](https://orvydo.com/pricing/) · **[Accès anticipé (EN)](https://orvydo.com/early-access/)**
+[Site officiel](https://orvydo.com/fr/) · [Visite interactive (EN)](https://orvydo.com/interactive-demo/) · [Tarifs (EN)](https://orvydo.com/pricing/) · [Conseiller produit IA (ChatGPT)](https://chatgpt.com/b/https-orvydo-com) · **[Accès anticipé (EN)](https://orvydo.com/early-access/)**
 
 [English](README.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · **Français**
 
@@ -106,7 +106,7 @@ ORVYDO Business est un SaaS commercial proposant des formules selon la capacité
 
 **Des échéances visibles. Des responsabilités claires. Des justificatifs à portée de main.**
 
-[**Accès anticipé (EN)**](https://orvydo.com/early-access/) · [Visite du produit (EN)](https://orvydo.com/interactive-demo/) · [Contact (EN)](https://orvydo.com/contact/)
+[**Accès anticipé (EN)**](https://orvydo.com/early-access/) · [Visite du produit (EN)](https://orvydo.com/interactive-demo/) · [Contact (EN)](https://orvydo.com/contact/) · [Conseiller produit IA (ChatGPT)](https://chatgpt.com/b/https-orvydo-com)
 
 L'inscription à l'accès anticipé est gratuite, sans engagement et ne nécessite aucune carte bancaire.
 
