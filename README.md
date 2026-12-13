@@ -10,7 +10,7 @@ Deadline tracking, document management and operational compliance — brought to
 
 **Less admin. Less stress. More time for your business.**
 
-[Official website](https://orvydo.com/) · [Interactive product tour](https://orvydo.com/interactive-demo/) · [Pricing](https://orvydo.com/pricing/) · **[Join early access](https://orvydo.com/early-access/)**
+[Official website](https://orvydo.com/) · [Interactive product tour](https://orvydo.com/interactive-demo/) · [Pricing](https://orvydo.com/pricing/) · [AI product advisor (ChatGPT)](https://chatgpt.com/b/https-orvydo-com) · **[Join early access](https://orvydo.com/early-access/)**
 
 **English** · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Français](README.fr.md)
 
@@ -113,7 +113,7 @@ ORVYDO Business is offered as commercial SaaS with capacity-based plans. The pri
 
 **Make important deadlines visible. Make responsibility clear. Keep evidence within reach.**
 
-[**Join early access**](https://orvydo.com/early-access/) · [Take the product tour](https://orvydo.com/interactive-demo/) · [Contact ORVYDO](https://orvydo.com/contact/)
+[**Join early access**](https://orvydo.com/early-access/) · [Take the product tour](https://orvydo.com/interactive-demo/) · [Contact ORVYDO](https://orvydo.com/contact/) · [AI product advisor (ChatGPT)](https://chatgpt.com/b/https-orvydo-com)
 
 Early-access registration is free and non-binding. No credit card is required.
 
